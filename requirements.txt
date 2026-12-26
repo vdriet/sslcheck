@@ -22,7 +22,7 @@ pydig==0.4.0
 Pygments==2.21.1
 pylint==4.1.5
 pytest==9.2.0
-python-dotenv==1.2.4
+python-dotenv==1.2.5
 requests==2.34.2
 setuptools==84.2.1
 tomlkit==0.15.3
